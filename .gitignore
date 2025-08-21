@@ -1,0 +1,18 @@
+# Ignore system files and folders
+AppData/
+Cookies/
+Desktop.ini
+Thumbs.db
+*.log
+*.exe
+
+# Ignore OneDrive folder (if present)
+OneDrive/
+
+# Ignore VirtualBox VMs
+.VirtualBox/
+
+# Ignore IDE settings (adjust if needed)
+.vscode/
+.idea/
+*.suo
